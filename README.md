@@ -49,22 +49,29 @@
 
 ### 📊 GitHub 数据统计
 
+<!--
+  说明：原版常用 github-readme-stats.vercel.app，但那个域名在国内网络下基本连不上，
+  这里换成了两个国内也能直接加载的服务。如果你有代理，可以换回 vercel 版：
+  https://github-readme-stats.vercel.app/api?username=Heluowen&show_icons=true&locale=cn
+-->
+
 <div align="center">
-  <!-- 左侧：综合数据统计（亮/暗模式自动切换，中文界面） -->
+  <!-- 连续提交统计（亮/暗模式自动切换，中文界面） -->
   <a href="https://github.com/Heluowen">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Heluowen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&locale=cn" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Heluowen&show_icons=true&theme=default&hide_border=true&locale=cn" />
-      <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Heluowen&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" alt="GitHub 数据统计" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Heluowen&locale=zh&theme=tokyonight&hide_border=true&background=0D1117" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Heluowen&locale=zh&hide_border=true" />
+      <img height="165em" src="https://streak-stats.demolab.com?user=Heluowen&locale=zh&theme=tokyonight&hide_border=true&background=0D1117" alt="连续提交统计" />
     </picture>
   </a>
-  <!-- 右侧：常用语言占比 -->
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- 贡献热力图（取主色 #22d3ee，和主页配色一致） -->
   <a href="https://github.com/Heluowen">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Heluowen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&locale=cn" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Heluowen&layout=compact&theme=default&hide_border=true&locale=cn" />
-      <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heluowen&layout=compact&theme=tokyonight&hide_border=true&locale=cn" alt="常用语言占比" />
-    </picture>
+    <img alt="GitHub 贡献热力图" src="https://ghchart.rshah.org/22d3ee/Heluowen" />
   </a>
 </div>
 
