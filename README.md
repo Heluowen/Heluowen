@@ -1,67 +1,59 @@
 <h1 align="center">你好，我是 Heluowen（河洛温）！</h1>
 
 <p align="center">
-  <b>大学生 · 折腾 AstrBot 插件、MCP Server 和网页音游</b><br/>
-  <sub>想到什么就想立刻做出来看看</sub>
+  <b>大学生 · 折腾桌面工具、Docker 容器集群、MCP Server 与 AI 插件</b><br/>
+  <sub>想到什么就想立刻做出来看看 · 深夜写 bug，白天对着 <code>cargo clippy</code> 发呆</sub>
 </p>
 
 ---
 
-### 🧑‍💻 关于我
+### 🏆 近期主力项目
 
-- 🔭 **MCP 与赛事数据：** 用 **Rust** + `rmcp` 写 **[cs-mcp](https://github.com/Heluowen/cs-mcp)**，把 CS2 的赛程、比分、世界排名包成 8 个 MCP tool，Claude / Cursor / AstrBot 都能直接调。
-- 🤖 **AstrBot 生态：** **[Token 用量看板](https://github.com/Heluowen/astrbot_plugin_token_dashboard)** 把每次调用的 token 用量和前缀缓存命中率画出来，顺手搞明白了「命中率就是钱」。
-- 🧰 **自己用得上就先做出来：** **[Campus Life Tools](https://github.com/Heluowen/Campus_Life_Tools)** 电费一键充值 + 燃气余额查询推送，宿舍断电前提醒我一次。
-- 🎮 **网页游戏：** **[4K Otogeme](https://github.com/Heluowen/4K-otogeme)** 纯前端实现的 4K 音游，浏览器打开就能玩。
-- ☕ **日常续航：** 深夜写 bug，白天对着 `cargo clippy` 发呆。
-- 🏠 **个人主页与博客：** **[heluowen.github.io](https://heluowen.github.io)** —— Jekyll + 深色毛玻璃，背景图可以随便换。
+- ⚔️ **[SilverPalace-Toolkit](https://github.com/Heluowen/SilverPalace-Toolkit) `v1.0.8`** —— 《白银之城》离线优先桌面破幕手账（`PySide6` + 原生 `QPainter` 图表），支持国服/国际服定向代理同步、50k 蒙特卡洛欧非雷达、内存临时 CA 与 Ed25519 签名更新。
+- 🐳 **[cloud-computing-lab](https://github.com/Heluowen/cloud-computing-lab)** —— 基于 Docker Compose 的 **10 容器** Web 应用集群（`Nginx` 负载均衡 + `Flask ×3` + `MySQL` + `Redis` + `Loki / Promtail / Grafana`），实测三种负载策略与单副本故障自动摘除。
+- ✨ **[StellaSora-Gacha-Analyzer](https://github.com/Heluowen/StellaSora-Gacha-Analyzer) `v1.1.0`** —— 《星塔旅人》纯本地离线视觉 `RapidOCR` 抽卡分析仪，零抓包零读内存，支持 160/120 双轨保底追踪、全量 147 张官方头像、欧非评估与高清战报长图。
+
+### 🧩 更多项目
+
+- 🔭 **[cs-mcp](https://github.com/Heluowen/cs-mcp)** —— `Rust` + `rmcp` 写的 CS2 赛事 MCP Server（8 个 tool，Claude / Cursor / AstrBot 直接调）。
+- 🤖 **[Token 用量看板](https://github.com/Heluowen/astrbot_plugin_token_dashboard)** —— AstrBot 插件，可视化每次调用的 token 消耗与前缀缓存命中率，顺手搞明白「命中率就是钱」。
+- 🧰 **[Campus Life Tools](https://github.com/Heluowen/Campus_Life_Tools)** —— 宿舍电费 + 燃气余额监控，带 SQLite CRUD、长周期趋势图、室友 AA 账单与托盘控制中心。
+- 🎮 **[4K Otogeme](https://github.com/Heluowen/4K-otogeme)** —— 纯前端实现的 4K 网页音游，浏览器打开即玩。
+- 🏠 **[heluowen.github.io](https://heluowen.github.io)** —— Jekyll + 星雾液态玻璃个人博客，带归档、命令搜索与可换壁纸画廊。
 
 ---
 
-### 🛠️ 技术栈与开发环境
+### 🛠️ 常用技术栈
 
 <div align="center">
 
-<!-- 主力语言 -->
+![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=38bdf8)
+![Rust](https://img.shields.io/badge/Rust-1e293b?style=flat-square&logo=rust&logoColor=f8fafc)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=60a5fa)
+![PySide6 / Qt](https://img.shields.io/badge/PySide6_%2F_Qt-1e293b?style=flat-square&logo=qt&logoColor=4ade80)
+![Docker](https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=38bdf8)
+![Nginx](https://img.shields.io/badge/Nginx-1e293b?style=flat-square&logo=nginx&logoColor=4ade80)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-<!-- 前端 -->
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-
-<!-- 工具链与运行环境 -->
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-1e293b?style=flat-square&logo=flask&logoColor=f8fafc)
+![MySQL](https://img.shields.io/badge/MySQL-1e293b?style=flat-square&logo=mysql&logoColor=60a5fa)
+![Redis](https://img.shields.io/badge/Redis-1e293b?style=flat-square&logo=redis&logoColor=f87171)
+![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=flat-square&logo=sqlite&logoColor=38bdf8)
+![Linux](https://img.shields.io/badge/Linux-1e293b?style=flat-square&logo=linux&logoColor=facc15)
+![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=fb923c)
 
 </div>
 
 ---
 
-### 📊 GitHub 数据统计
-
-<!--
-  说明：原版常用 github-readme-stats.vercel.app，但那个域名在国内网络下基本连不上，
-  这里换成了两个国内也能直接加载的服务。如果你有代理，可以换回 vercel 版：
-  https://github-readme-stats.vercel.app/api?username=Heluowen&show_icons=true&locale=cn
--->
+### 📊 GitHub 统计与贡献贪吃蛇
 
 <div align="center">
-  <!-- 连续提交统计（亮/暗模式自动切换，中文界面） -->
+  <!-- 连续提交统计（亮/暗模式自动切换，极夜青紫配色） -->
   <a href="https://github.com/Heluowen">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Heluowen&locale=zh&theme=tokyonight&hide_border=true&background=0D1117" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Heluowen&locale=zh&hide_border=true" />
-      <img height="165em" src="https://streak-stats.demolab.com?user=Heluowen&locale=zh&theme=tokyonight&hide_border=true&background=0D1117" alt="连续提交统计" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Heluowen&locale=zh&theme=tokyonight&hide_border=true&background=0D1117&ring=22d3ee&fire=a855f7&currStreakLabel=22d3ee" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Heluowen&locale=zh&hide_border=true&ring=0891b2&fire=7c3aed&currStreakLabel=0891b2" />
+      <img height="165em" src="https://streak-stats.demolab.com?user=Heluowen&locale=zh&theme=tokyonight&hide_border=true&background=0D1117&ring=22d3ee&fire=a855f7&currStreakLabel=22d3ee" alt="连续提交统计" />
     </picture>
   </a>
 </div>
@@ -69,16 +61,7 @@
 <br/>
 
 <div align="center">
-  <!-- 贡献热力图（取主色 #22d3ee，和主页配色一致） -->
-  <a href="https://github.com/Heluowen">
-    <img alt="GitHub 贡献热力图" src="https://ghchart.rshah.org/22d3ee/Heluowen" />
-  </a>
-</div>
-
----
-
-<div align="center">
-  <!-- 贪吃蛇动画：由 GitHub Actions 定时生成到 output 分支 -->
+  <!-- 自定义无越界增长型贪吃蛇动画：由 scripts/generate-snake.mjs 经 GitHub Actions 定时生成到 output 分支 -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Heluowen/Heluowen/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Heluowen/Heluowen/output/github-contribution-grid-snake.svg" />
